@@ -1,0 +1,4 @@
+Вариант,Уникальных слов,Метод,WordNet доступен
+До нормализации,96245,Словоформы Train,True
+После стемминга,69655,SnowballStemmer,True
+После WordNet-лемматизации,79798,NLTK WordNetLemmatizer (verb → noun; без контекстной POS-разметки),True
