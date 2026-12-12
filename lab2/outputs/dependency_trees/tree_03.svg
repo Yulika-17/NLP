@@ -1,0 +1,227 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" xml:lang="en" id="0f5a8ec33feb4fc681fd2a41945aebd8-0" class="displacy" width="2120" height="309.5" direction="ltr" style="max-width: none; height: 309.5px; color: #000000; background: #ffffff; font-family: Arial; direction: ltr">
+<text class="displacy-token" fill="currentColor" text-anchor="middle" y="219.5">
+    <tspan class="displacy-word" fill="currentColor" x="50">Open</tspan>
+    <tspan class="displacy-tag" dy="2em" fill="currentColor" x="50">ADJ</tspan>
+</text>
+
+<text class="displacy-token" fill="currentColor" text-anchor="middle" y="219.5">
+    <tspan class="displacy-word" fill="currentColor" x="165">borders</tspan>
+    <tspan class="displacy-tag" dy="2em" fill="currentColor" x="165">NOUN</tspan>
+</text>
+
+<text class="displacy-token" fill="currentColor" text-anchor="middle" y="219.5">
+    <tspan class="displacy-word" fill="currentColor" x="280">under</tspan>
+    <tspan class="displacy-tag" dy="2em" fill="currentColor" x="280">ADP</tspan>
+</text>
+
+<text class="displacy-token" fill="currentColor" text-anchor="middle" y="219.5">
+    <tspan class="displacy-word" fill="currentColor" x="395">8</tspan>
+    <tspan class="displacy-tag" dy="2em" fill="currentColor" x="395">NUM</tspan>
+</text>
+
+<text class="displacy-token" fill="currentColor" text-anchor="middle" y="219.5">
+    <tspan class="displacy-word" fill="currentColor" x="510">years</tspan>
+    <tspan class="displacy-tag" dy="2em" fill="currentColor" x="510">NOUN</tspan>
+</text>
+
+<text class="displacy-token" fill="currentColor" text-anchor="middle" y="219.5">
+    <tspan class="displacy-word" fill="currentColor" x="625">of</tspan>
+    <tspan class="displacy-tag" dy="2em" fill="currentColor" x="625">ADP</tspan>
+</text>
+
+<text class="displacy-token" fill="currentColor" text-anchor="middle" y="219.5">
+    <tspan class="displacy-word" fill="currentColor" x="740">Obama</tspan>
+    <tspan class="displacy-tag" dy="2em" fill="currentColor" x="740">PROPN</tspan>
+</text>
+
+<text class="displacy-token" fill="currentColor" text-anchor="middle" y="219.5">
+    <tspan class="displacy-word" fill="currentColor" x="855">is</tspan>
+    <tspan class="displacy-tag" dy="2em" fill="currentColor" x="855">AUX</tspan>
+</text>
+
+<text class="displacy-token" fill="currentColor" text-anchor="middle" y="219.5">
+    <tspan class="displacy-word" fill="currentColor" x="970">costing</tspan>
+    <tspan class="displacy-tag" dy="2em" fill="currentColor" x="970">VERB</tspan>
+</text>
+
+<text class="displacy-token" fill="currentColor" text-anchor="middle" y="219.5">
+    <tspan class="displacy-word" fill="currentColor" x="1085">American</tspan>
+    <tspan class="displacy-tag" dy="2em" fill="currentColor" x="1085">ADJ</tspan>
+</text>
+
+<text class="displacy-token" fill="currentColor" text-anchor="middle" y="219.5">
+    <tspan class="displacy-word" fill="currentColor" x="1200">taxpayers</tspan>
+    <tspan class="displacy-tag" dy="2em" fill="currentColor" x="1200">NOUN</tspan>
+</text>
+
+<text class="displacy-token" fill="currentColor" text-anchor="middle" y="219.5">
+    <tspan class="displacy-word" fill="currentColor" x="1315">a</tspan>
+    <tspan class="displacy-tag" dy="2em" fill="currentColor" x="1315">DET</tspan>
+</text>
+
+<text class="displacy-token" fill="currentColor" text-anchor="middle" y="219.5">
+    <tspan class="displacy-word" fill="currentColor" x="1430">tremendous</tspan>
+    <tspan class="displacy-tag" dy="2em" fill="currentColor" x="1430">ADJ</tspan>
+</text>
+
+<text class="displacy-token" fill="currentColor" text-anchor="middle" y="219.5">
+    <tspan class="displacy-word" fill="currentColor" x="1545">amount</tspan>
+    <tspan class="displacy-tag" dy="2em" fill="currentColor" x="1545">NOUN</tspan>
+</text>
+
+<text class="displacy-token" fill="currentColor" text-anchor="middle" y="219.5">
+    <tspan class="displacy-word" fill="currentColor" x="1660">more</tspan>
+    <tspan class="displacy-tag" dy="2em" fill="currentColor" x="1660">ADJ</tspan>
+</text>
+
+<text class="displacy-token" fill="currentColor" text-anchor="middle" y="219.5">
+    <tspan class="displacy-word" fill="currentColor" x="1775">than</tspan>
+    <tspan class="displacy-tag" dy="2em" fill="currentColor" x="1775">ADP</tspan>
+</text>
+
+<text class="displacy-token" fill="currentColor" text-anchor="middle" y="219.5">
+    <tspan class="displacy-word" fill="currentColor" x="1890">ever</tspan>
+    <tspan class="displacy-tag" dy="2em" fill="currentColor" x="1890">ADV</tspan>
+</text>
+
+<text class="displacy-token" fill="currentColor" text-anchor="middle" y="219.5">
+    <tspan class="displacy-word" fill="currentColor" x="2005">before!</tspan>
+    <tspan class="displacy-tag" dy="2em" fill="currentColor" x="2005">ADV</tspan>
+</text>
+
+<g class="displacy-arrow">
+    <path class="displacy-arc" id="arrow-0f5a8ec33feb4fc681fd2a41945aebd8-0-0" stroke-width="2px" d="M62,174.5 62,155.33333333333334 159.0,155.33333333333334 159.0,174.5" fill="none" stroke="currentColor"/>
+    <text dy="1.25em" style="font-size: 0.8em; letter-spacing: 1px">
+        <textPath xlink:href="#arrow-0f5a8ec33feb4fc681fd2a41945aebd8-0-0" class="displacy-label" startOffset="50%" side="left" fill="currentColor" text-anchor="middle">amod</textPath>
+    </text>
+    <path class="displacy-arrowhead" d="M62,176.5 L58,168.5 66,168.5" fill="currentColor"/>
+</g>
+
+<g class="displacy-arrow">
+    <path class="displacy-arc" id="arrow-0f5a8ec33feb4fc681fd2a41945aebd8-0-1" stroke-width="2px" d="M177,174.5 177,117.0 970.0,117.0 970.0,174.5" fill="none" stroke="currentColor"/>
+    <text dy="1.25em" style="font-size: 0.8em; letter-spacing: 1px">
+        <textPath xlink:href="#arrow-0f5a8ec33feb4fc681fd2a41945aebd8-0-1" class="displacy-label" startOffset="50%" side="left" fill="currentColor" text-anchor="middle">nsubj</textPath>
+    </text>
+    <path class="displacy-arrowhead" d="M177,176.5 L173,168.5 181,168.5" fill="currentColor"/>
+</g>
+
+<g class="displacy-arrow">
+    <path class="displacy-arc" id="arrow-0f5a8ec33feb4fc681fd2a41945aebd8-0-2" stroke-width="2px" d="M177,174.5 177,155.33333333333334 274.0,155.33333333333334 274.0,174.5" fill="none" stroke="currentColor"/>
+    <text dy="1.25em" style="font-size: 0.8em; letter-spacing: 1px">
+        <textPath xlink:href="#arrow-0f5a8ec33feb4fc681fd2a41945aebd8-0-2" class="displacy-label" startOffset="50%" side="left" fill="currentColor" text-anchor="middle">prep</textPath>
+    </text>
+    <path class="displacy-arrowhead" d="M274.0,176.5 L278.0,168.5 270.0,168.5" fill="currentColor"/>
+</g>
+
+<g class="displacy-arrow">
+    <path class="displacy-arc" id="arrow-0f5a8ec33feb4fc681fd2a41945aebd8-0-3" stroke-width="2px" d="M407,174.5 407,155.33333333333334 504.0,155.33333333333334 504.0,174.5" fill="none" stroke="currentColor"/>
+    <text dy="1.25em" style="font-size: 0.8em; letter-spacing: 1px">
+        <textPath xlink:href="#arrow-0f5a8ec33feb4fc681fd2a41945aebd8-0-3" class="displacy-label" startOffset="50%" side="left" fill="currentColor" text-anchor="middle">nummod</textPath>
+    </text>
+    <path class="displacy-arrowhead" d="M407,176.5 L403,168.5 411,168.5" fill="currentColor"/>
+</g>
+
+<g class="displacy-arrow">
+    <path class="displacy-arc" id="arrow-0f5a8ec33feb4fc681fd2a41945aebd8-0-4" stroke-width="2px" d="M292,174.5 292,136.16666666666666 507.0,136.16666666666666 507.0,174.5" fill="none" stroke="currentColor"/>
+    <text dy="1.25em" style="font-size: 0.8em; letter-spacing: 1px">
+        <textPath xlink:href="#arrow-0f5a8ec33feb4fc681fd2a41945aebd8-0-4" class="displacy-label" startOffset="50%" side="left" fill="currentColor" text-anchor="middle">pobj</textPath>
+    </text>
+    <path class="displacy-arrowhead" d="M507.0,176.5 L511.0,168.5 503.0,168.5" fill="currentColor"/>
+</g>
+
+<g class="displacy-arrow">
+    <path class="displacy-arc" id="arrow-0f5a8ec33feb4fc681fd2a41945aebd8-0-5" stroke-width="2px" d="M522,174.5 522,155.33333333333334 619.0,155.33333333333334 619.0,174.5" fill="none" stroke="currentColor"/>
+    <text dy="1.25em" style="font-size: 0.8em; letter-spacing: 1px">
+        <textPath xlink:href="#arrow-0f5a8ec33feb4fc681fd2a41945aebd8-0-5" class="displacy-label" startOffset="50%" side="left" fill="currentColor" text-anchor="middle">prep</textPath>
+    </text>
+    <path class="displacy-arrowhead" d="M619.0,176.5 L623.0,168.5 615.0,168.5" fill="currentColor"/>
+</g>
+
+<g class="displacy-arrow">
+    <path class="displacy-arc" id="arrow-0f5a8ec33feb4fc681fd2a41945aebd8-0-6" stroke-width="2px" d="M637,174.5 637,155.33333333333334 734.0,155.33333333333334 734.0,174.5" fill="none" stroke="currentColor"/>
+    <text dy="1.25em" style="font-size: 0.8em; letter-spacing: 1px">
+        <textPath xlink:href="#arrow-0f5a8ec33feb4fc681fd2a41945aebd8-0-6" class="displacy-label" startOffset="50%" side="left" fill="currentColor" text-anchor="middle">pobj</textPath>
+    </text>
+    <path class="displacy-arrowhead" d="M734.0,176.5 L738.0,168.5 730.0,168.5" fill="currentColor"/>
+</g>
+
+<g class="displacy-arrow">
+    <path class="displacy-arc" id="arrow-0f5a8ec33feb4fc681fd2a41945aebd8-0-7" stroke-width="2px" d="M867,174.5 867,155.33333333333334 964.0,155.33333333333334 964.0,174.5" fill="none" stroke="currentColor"/>
+    <text dy="1.25em" style="font-size: 0.8em; letter-spacing: 1px">
+        <textPath xlink:href="#arrow-0f5a8ec33feb4fc681fd2a41945aebd8-0-7" class="displacy-label" startOffset="50%" side="left" fill="currentColor" text-anchor="middle">aux</textPath>
+    </text>
+    <path class="displacy-arrowhead" d="M867,176.5 L863,168.5 871,168.5" fill="currentColor"/>
+</g>
+
+<g class="displacy-arrow">
+    <path class="displacy-arc" id="arrow-0f5a8ec33feb4fc681fd2a41945aebd8-0-8" stroke-width="2px" d="M1097,174.5 1097,155.33333333333334 1194.0,155.33333333333334 1194.0,174.5" fill="none" stroke="currentColor"/>
+    <text dy="1.25em" style="font-size: 0.8em; letter-spacing: 1px">
+        <textPath xlink:href="#arrow-0f5a8ec33feb4fc681fd2a41945aebd8-0-8" class="displacy-label" startOffset="50%" side="left" fill="currentColor" text-anchor="middle">amod</textPath>
+    </text>
+    <path class="displacy-arrowhead" d="M1097,176.5 L1093,168.5 1101,168.5" fill="currentColor"/>
+</g>
+
+<g class="displacy-arrow">
+    <path class="displacy-arc" id="arrow-0f5a8ec33feb4fc681fd2a41945aebd8-0-9" stroke-width="2px" d="M982,174.5 982,136.16666666666666 1197.0,136.16666666666666 1197.0,174.5" fill="none" stroke="currentColor"/>
+    <text dy="1.25em" style="font-size: 0.8em; letter-spacing: 1px">
+        <textPath xlink:href="#arrow-0f5a8ec33feb4fc681fd2a41945aebd8-0-9" class="displacy-label" startOffset="50%" side="left" fill="currentColor" text-anchor="middle">dative</textPath>
+    </text>
+    <path class="displacy-arrowhead" d="M1197.0,176.5 L1201.0,168.5 1193.0,168.5" fill="currentColor"/>
+</g>
+
+<g class="displacy-arrow">
+    <path class="displacy-arc" id="arrow-0f5a8ec33feb4fc681fd2a41945aebd8-0-10" stroke-width="2px" d="M1327,174.5 1327,136.16666666666666 1542.0,136.16666666666666 1542.0,174.5" fill="none" stroke="currentColor"/>
+    <text dy="1.25em" style="font-size: 0.8em; letter-spacing: 1px">
+        <textPath xlink:href="#arrow-0f5a8ec33feb4fc681fd2a41945aebd8-0-10" class="displacy-label" startOffset="50%" side="left" fill="currentColor" text-anchor="middle">det</textPath>
+    </text>
+    <path class="displacy-arrowhead" d="M1327,176.5 L1323,168.5 1331,168.5" fill="currentColor"/>
+</g>
+
+<g class="displacy-arrow">
+    <path class="displacy-arc" id="arrow-0f5a8ec33feb4fc681fd2a41945aebd8-0-11" stroke-width="2px" d="M1442,174.5 1442,155.33333333333334 1539.0,155.33333333333334 1539.0,174.5" fill="none" stroke="currentColor"/>
+    <text dy="1.25em" style="font-size: 0.8em; letter-spacing: 1px">
+        <textPath xlink:href="#arrow-0f5a8ec33feb4fc681fd2a41945aebd8-0-11" class="displacy-label" startOffset="50%" side="left" fill="currentColor" text-anchor="middle">amod</textPath>
+    </text>
+    <path class="displacy-arrowhead" d="M1442,176.5 L1438,168.5 1446,168.5" fill="currentColor"/>
+</g>
+
+<g class="displacy-arrow">
+    <path class="displacy-arc" id="arrow-0f5a8ec33feb4fc681fd2a41945aebd8-0-12" stroke-width="2px" d="M982,174.5 982,117.0 1545.0,117.0 1545.0,174.5" fill="none" stroke="currentColor"/>
+    <text dy="1.25em" style="font-size: 0.8em; letter-spacing: 1px">
+        <textPath xlink:href="#arrow-0f5a8ec33feb4fc681fd2a41945aebd8-0-12" class="displacy-label" startOffset="50%" side="left" fill="currentColor" text-anchor="middle">dobj</textPath>
+    </text>
+    <path class="displacy-arrowhead" d="M1545.0,176.5 L1549.0,168.5 1541.0,168.5" fill="currentColor"/>
+</g>
+
+<g class="displacy-arrow">
+    <path class="displacy-arc" id="arrow-0f5a8ec33feb4fc681fd2a41945aebd8-0-13" stroke-width="2px" d="M1557,174.5 1557,155.33333333333334 1654.0,155.33333333333334 1654.0,174.5" fill="none" stroke="currentColor"/>
+    <text dy="1.25em" style="font-size: 0.8em; letter-spacing: 1px">
+        <textPath xlink:href="#arrow-0f5a8ec33feb4fc681fd2a41945aebd8-0-13" class="displacy-label" startOffset="50%" side="left" fill="currentColor" text-anchor="middle">amod</textPath>
+    </text>
+    <path class="displacy-arrowhead" d="M1654.0,176.5 L1658.0,168.5 1650.0,168.5" fill="currentColor"/>
+</g>
+
+<g class="displacy-arrow">
+    <path class="displacy-arc" id="arrow-0f5a8ec33feb4fc681fd2a41945aebd8-0-14" stroke-width="2px" d="M1672,174.5 1672,155.33333333333334 1769.0,155.33333333333334 1769.0,174.5" fill="none" stroke="currentColor"/>
+    <text dy="1.25em" style="font-size: 0.8em; letter-spacing: 1px">
+        <textPath xlink:href="#arrow-0f5a8ec33feb4fc681fd2a41945aebd8-0-14" class="displacy-label" startOffset="50%" side="left" fill="currentColor" text-anchor="middle">prep</textPath>
+    </text>
+    <path class="displacy-arrowhead" d="M1769.0,176.5 L1773.0,168.5 1765.0,168.5" fill="currentColor"/>
+</g>
+
+<g class="displacy-arrow">
+    <path class="displacy-arc" id="arrow-0f5a8ec33feb4fc681fd2a41945aebd8-0-15" stroke-width="2px" d="M1902,174.5 1902,155.33333333333334 1999.0,155.33333333333334 1999.0,174.5" fill="none" stroke="currentColor"/>
+    <text dy="1.25em" style="font-size: 0.8em; letter-spacing: 1px">
+        <textPath xlink:href="#arrow-0f5a8ec33feb4fc681fd2a41945aebd8-0-15" class="displacy-label" startOffset="50%" side="left" fill="currentColor" text-anchor="middle">advmod</textPath>
+    </text>
+    <path class="displacy-arrowhead" d="M1902,176.5 L1898,168.5 1906,168.5" fill="currentColor"/>
+</g>
+
+<g class="displacy-arrow">
+    <path class="displacy-arc" id="arrow-0f5a8ec33feb4fc681fd2a41945aebd8-0-16" stroke-width="2px" d="M1787,174.5 1787,136.16666666666666 2002.0,136.16666666666666 2002.0,174.5" fill="none" stroke="currentColor"/>
+    <text dy="1.25em" style="font-size: 0.8em; letter-spacing: 1px">
+        <textPath xlink:href="#arrow-0f5a8ec33feb4fc681fd2a41945aebd8-0-16" class="displacy-label" startOffset="50%" side="left" fill="currentColor" text-anchor="middle">pcomp</textPath>
+    </text>
+    <path class="displacy-arrowhead" d="M2002.0,176.5 L2006.0,168.5 1998.0,168.5" fill="currentColor"/>
+</g>
+</svg>
